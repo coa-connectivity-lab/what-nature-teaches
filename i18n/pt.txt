@@ -1768,3 +1768,7 @@ Trabalhar em segurança, e parar um trabalho perigoso
 Calcular o preço dos cuidados depois da plantação
 #29134d66
 As lições dão uma primeira prática, em terreno de treino. Não substituem o responsável ambiental da mina, os seus engenheiros nem um laboratório. Ainda não tratam das perfurações, da poeira, do ruído, das barragens de rejeitados nem do dinheiro reservado para o encerramento.
+#ea318ccf
+Há 134 lugares de voluntariado abertos em Acra e Joanesburgo: um vídeo de 110 segundos em inglês, com legendas em inglês (26 de dezembro de 2026). Narração com a voz de Linda, em parte gerada com IA. Fotografia: zebras no Parque Nacional de Pilanesberg, South African Tourism, CC BY 2.0. <1>Avaliar e comentar</1>. <2>Ver a palestra de 15 minutos de 23 de dezembro de 2026</2>.
+#0b48211e
+<1>Ser voluntário com o formulário</1> <2>Escolher a sua função no GitHub</2>
