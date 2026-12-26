@@ -1694,3 +1694,67 @@ Izithombe zesathelayithi azithathi indawo yomuntu okhona endaweni. Izindawo zoku
 Isikhathi esihle sokuqala singaphambi kokuba imayini ivulwe. Umphakathi ungasho-ke ukuthi yini okungafanele ithintwe, nokuthi iyiphi inhlabathi, imbewu nezitshalo okumele kugcinelwe ukuvuselela. Uma imayini isivele isebenza noma ivaliwe, siqala ngomhlaba njengoba unjalo.
 #d72995e7
 Ukumbiwa kwezimbiwa kungaphezu kosuku okuvalwa ngalo imayini. Kuhlanganisa ukuhlola izimbiwa, ukuhlela nomsebenzi wansuku zonke, futhi isigaba ngasinye singalimaza umhlaba namanzi, noma sikuvikele. Ukuvuselelwa komhlaba kumele kube yingxenye yazo zonke lezi zigaba. <1>Okumele kwenziwe esigabeni ngasinye</1>
+#b8e02cd3
+Yisiphi isifundo esisiza esigabeni ngasinye semayini
+#9b5f5525
+Izimayini zingaphezu kokuvalwa, nezifundo zinjalo. Ithebula libonisa lapho isifundo ngasinye sisiza khona.
+#188ecdea
+Isifundo
+#5052e7b9
+Ukuhlola izimbiwa
+#0005027d
+Ukuhlela
+#e325d6a4
+Umsebenzi wansuku zonke
+#84e77ec9
+Ukuvalwa kwemayini
+#93fc7b81
+Kala ukujula kwenhlabathi engaphezulu ngaphambi kokumba izimbobo
+#862570a4
+Nquma lapho inhlabathi engaphezulu izogcinwa khona, ngezinqwaba eziphansi
+#8020e211
+Susa inhlabathi engaphezulu kuqala, uyibeke eceleni, unciphise ukuguguleka emithambekeni
+#b079dd49
+Buyisela inhlabathi engaphezulu bese uvikela imithambeka
+#e24c66b0
+Dweba imephu yomfudlana bese ubhala isimo sawo ngaphambi kokuba umsebenzi uqale
+#58ef24ff
+Phawula lapho amanzi angcolile angaphuma khona emayini, nokuthi yini engawavimba
+#2772581c
+Bheka izimpawu eziyisixwayiso, kala i-pH, thumela amasampula elebhu
+#c065e304
+Qamba ozohlola amanzi nodaka lwamaxhaphozi
+#ecb19969
+Bhala uhlu lwezitshalo zomdabu nokuthi abantu bazisebenzisela ini
+#a9e1772d
+Khetha imbewu okumele igcinwe, ucele imvume
+#ab10982b
+Qoqa imbewu, uyihlole, uqhube inasari
+#df678609
+Tshala utshani kuqala, bese kuba izihlahlana nezihlahla; emhlabathini ongcolile, ngemva komphumela welebhu
+#3c4a3ae0
+Cela imvume ngaphambi kokuba umsebenzi uqale, bese ulalela
+#d08d14b5
+Dwebani imephu ndawonye: umhlaba wawusetshenziselwa ini, nokuthi abantu bafunani ngemva kwalokho
+#6108bd55
+Qhubeka ulalela: abantu bangashintsha umqondo
+#25024f72
+Vumelanani ngokuthi ubani onakekela umhlaba
+#ab4cc819
+Thatha izithombe nezilinganiso zokuqala, ukuze uqhathanise kamuva
+#6a0d3dfe
+Khetha izindawo, indlela nenkathi yonyaka yokukala
+#2ab5e553
+Phinda izilinganiso ezifanayo, uhlole izithombe zesathelayithi endaweni
+#d6d828f6
+Bonisa okubuyile, unyaka nonyaka
+#5e664093
+Bhala uhlu lwezingozi ngaphambi kokuvakasha ngakunye
+#a853fb49
+Funda ithenda bese ubala intengo yomsebenzi
+#48e34c77
+Sebenza ngokuphepha, umise umsebenzi oyingozi
+#ea82f6cf
+Bala intengo yokunakekela ngemva kokutshala
+#29134d66
+Izifundo zinikeza umkhuba wokuqala, endaweni yokuqeqesha. Azithathi indawo yesikhulu sezemvelo semayini, onjiniyela bayo noma ilebhu. Okwamanje azikhulumi ngezimbobo zokuhlola, uthuli, umsindo, amadamu emfucuza yemayini noma imali ebekelwe ukuvalwa kwemayini.

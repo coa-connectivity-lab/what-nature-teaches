@@ -1693,3 +1693,67 @@ Picha za satelaiti hazichukui nafasi ya mtu aliyepo kwenye eneo. Sehemu za kuchi
 Wakati bora wa kuanza ni kabla ya mgodi kufunguliwa. Hapo jamii inaweza kusema nini kisiguswe, na ni udongo, mbegu na mimea gani ihifadhiwe kwa ajili ya urejeshaji. Ikiwa mgodi tayari unafanya kazi au umefungwa, tunaanza na ardhi ilivyo.
 #d72995e7
 Uchimbaji wa madini ni zaidi ya siku ya kufunga mgodi. Unajumuisha utafutaji wa madini, upangaji na kazi ya kila siku, na kila hatua inaweza kudhuru ardhi na maji, au kuvilinda. Ukarabati wa ardhi lazima uwe sehemu ya hatua zote. <1>Nini cha kufanya katika kila hatua</1>
+#b8e02cd3
+Somo lipi husaidia katika kila hatua ya mgodi
+#9b5f5525
+Uchimbaji wa madini ni zaidi ya kufunga mgodi, na masomo pia. Jedwali linaonyesha kila somo linasaidia wapi.
+#188ecdea
+Somo
+#5052e7b9
+Utafutaji wa madini
+#0005027d
+Upangaji
+#e325d6a4
+Kazi ya kila siku
+#84e77ec9
+Kufunga mgodi
+#93fc7b81
+Pima kina cha udongo wa juu kabla ya kuchimba mashimo
+#862570a4
+Amua mahali pa kuhifadhi udongo wa juu, katika marundo ya chini
+#8020e211
+Ondoa udongo wa juu kwanza, uweke kando, punguza mmomonyoko kwenye miteremko
+#b079dd49
+Rudisha udongo wa juu na ulinde miteremko
+#e24c66b0
+Chora ramani ya kijito na uandike hali yake kabla ya kazi kuanza
+#58ef24ff
+Weka alama mahali maji machafu yanaweza kutoka mgodini, na nini kinaweza kuyazuia
+#2772581c
+Tafuta dalili za hatari, pima pH, tuma sampuli maabara
+#c065e304
+Taja nani anakagua maji na tope la ardhi oevu
+#ecb19969
+Orodhesha mimea ya asili na matumizi yake kwa watu
+#a9e1772d
+Chagua mbegu za kuhifadhi, na uombe ruhusa
+#ab10982b
+Kusanya mbegu, zijaribu na uendeshe kitalu
+#df678609
+Panda nyasi kwanza, kisha vichaka na miti; kwenye ardhi iliyochafuliwa, baada ya matokeo ya maabara
+#3c4a3ae0
+Omba ridhaa kabla ya kazi kuanza, na usikilize
+#d08d14b5
+Choreni ramani pamoja: ardhi ilitumika kwa nini, na watu wanataka nini baadaye
+#6108bd55
+Endelea kusikiliza: watu wanaweza kubadilisha mawazo
+#25024f72
+Kubalianeni nani anatunza ardhi
+#ab4cc819
+Piga picha na uchukue vipimo vya kwanza, ili kulinganisha baadaye
+#6a0d3dfe
+Chagua mahali, njia na msimu wa kupima
+#2ab5e553
+Rudia vipimo vile vile, na uhakikishe picha za setilaiti kwenye eneo
+#d6d828f6
+Onyesha kilichorudi, mwaka baada ya mwaka
+#5e664093
+Orodhesha hatari kabla ya kila ziara
+#a853fb49
+Soma zabuni na upange bei ya kazi
+#48e34c77
+Fanya kazi kwa usalama, na usimamishe kazi ya hatari
+#ea82f6cf
+Panga bei ya utunzaji baada ya kupanda
+#29134d66
+Masomo yanatoa mazoezi ya kwanza, kwenye eneo la mafunzo. Hayachukui nafasi ya afisa wa mazingira wa mgodi, wahandisi wake wala maabara. Bado hayahusu mashimo ya utafiti, vumbi, kelele, mabwawa ya mabaki ya mgodi wala fedha zilizotengwa kwa ajili ya kufunga mgodi.

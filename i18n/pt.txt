@@ -1704,3 +1704,67 @@ As imagens de satélite não substituem alguém no local. As plataformas de perf
 A melhor altura para começar é antes de a mina abrir. A comunidade pode então dizer em que não se deve tocar, e que solo, sementes e plantas guardar para a recuperação. Se a mina já está a trabalhar ou encerrada, partimos da terra tal como está.
 #d72995e7
 A mineração é mais do que o dia em que uma mina fecha. Inclui a prospeção, o planeamento e o trabalho de cada dia, e cada etapa pode prejudicar a terra e a água, ou protegê-las. A reabilitação tem de fazer parte de todas elas. <1>O que fazer em cada etapa</1>
+#b8e02cd3
+Que lição ajuda em cada etapa de uma mina
+#9b5f5525
+A mineração é mais do que o encerramento, e as lições também. A tabela mostra onde cada uma ajuda.
+#188ecdea
+Lição
+#5052e7b9
+Prospeção
+#0005027d
+Planeamento
+#e325d6a4
+Trabalho diário
+#84e77ec9
+Encerramento
+#93fc7b81
+Medir a profundidade do solo superficial antes de perfurar
+#862570a4
+Decidir onde guardar o solo superficial, em montes baixos
+#8020e211
+Retirar primeiro o solo superficial, guardá-lo à parte, abrandar a erosão nas encostas
+#b079dd49
+Voltar a espalhar o solo superficial e proteger as encostas
+#e24c66b0
+Desenhar o mapa do ribeiro e anotar o seu estado antes dos trabalhos
+#58ef24ff
+Marcar por onde a água poluída pode sair da mina, e o que a pode travar
+#2772581c
+Procurar sinais de alerta, medir o pH, enviar amostras para um laboratório
+#c065e304
+Nomear quem verifica a água e a lama das zonas húmidas
+#ecb19969
+Fazer a lista das plantas nativas e dos seus usos
+#a9e1772d
+Escolher que sementes guardar, e pedir autorização
+#ab10982b
+Colher sementes, testá-las e manter um viveiro
+#df678609
+Plantar primeiro as ervas, depois os arbustos e as árvores; em solo poluído, depois de um resultado de laboratório
+#3c4a3ae0
+Pedir o consentimento antes do início dos trabalhos, e ouvir
+#d08d14b5
+Desenhar o mapa em conjunto: para que servia a terra, e o que as pessoas querem depois
+#6108bd55
+Continuar a ouvir: as pessoas podem mudar de opinião
+#25024f72
+Combinar quem cuida da terra
+#ab4cc819
+Tirar as primeiras fotografias e medidas, para comparar mais tarde
+#6a0d3dfe
+Escolher os lugares, o método e a estação para medir
+#2ab5e553
+Repetir as mesmas medidas, e verificar as imagens de satélite no terreno
+#d6d828f6
+Mostrar o que voltou, ano após ano
+#5e664093
+Fazer a lista dos perigos antes de cada visita
+#a853fb49
+Ler o concurso e calcular o preço do trabalho
+#48e34c77
+Trabalhar em segurança, e parar um trabalho perigoso
+#ea82f6cf
+Calcular o preço dos cuidados depois da plantação
+#29134d66
+As lições dão uma primeira prática, em terreno de treino. Não substituem o responsável ambiental da mina, os seus engenheiros nem um laboratório. Ainda não tratam das perfurações, da poeira, do ruído, das barragens de rejeitados nem do dinheiro reservado para o encerramento.

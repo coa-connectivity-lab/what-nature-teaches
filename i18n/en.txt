@@ -1235,6 +1235,70 @@ Part 6
 Work
 #14060002
 Work safely, read a rehabilitation tender and price a job.
+#b8e02cd3
+Which lesson helps at each stage of a mine
+#9b5f5525
+Mining is more than closure, and so are the lessons. The table shows where each one helps.
+#188ecdea
+Lesson
+#5052e7b9
+Prospecting
+#0005027d
+Planning
+#e325d6a4
+Daily work
+#84e77ec9
+Closure
+#93fc7b81
+Measure the depth of the topsoil before drilling
+#862570a4
+Decide where topsoil will be stored, in low heaps
+#8020e211
+Strip topsoil first, keep it apart, slow erosion on slopes
+#b079dd49
+Spread the topsoil back and protect the slopes
+#e24c66b0
+Map the stream and note its condition before work starts
+#58ef24ff
+Mark where dirty water could leave the mine, and what could stop it
+#2772581c
+Look for warning signs, test the pH, send samples to a laboratory
+#c065e304
+Name who checks the water and the mud of the wetlands
+#ecb19969
+List the native plants and what people use them for
+#a9e1772d
+Choose which seed to save, and ask permission
+#ab10982b
+Collect seed, test it and run a nursery
+#df678609
+Plant grasses first, then shrubs and trees; on polluted ground, after a laboratory result
+#3c4a3ae0
+Ask for consent before the work starts, and listen
+#d08d14b5
+Draw the map together: what the land was used for, and what people want after
+#6108bd55
+Keep listening: people can change their minds
+#25024f72
+Agree on who looks after the land
+#ab4cc819
+Take the first photos and measurements, to compare with later
+#6a0d3dfe
+Choose the places, the method and the season to measure
+#2ab5e553
+Repeat the same measurements, and check satellite images on the ground
+#d6d828f6
+Show what came back, year after year
+#5e664093
+List the hazards before each visit
+#a853fb49
+Read the tender and price the job
+#48e34c77
+Work safely, and stop work that is dangerous
+#ea82f6cf
+Price the care after planting
+#29134d66
+The lessons give a first practice, on training ground. They do not replace the mine's environmental officer, its engineers or a laboratory. They do not yet cover drill holes, dust, noise, tailings dams or the money set aside for closure.
 #587b74ac
 The lessons are already online and free: <1>choose one of the 21 hubs</1> to read them in its language and in English.
 #13984fa4
