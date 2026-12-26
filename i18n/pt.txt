@@ -1702,3 +1702,5 @@ Alguns danos não se podem desfazer, como os metais que chegam às águas subter
 As imagens de satélite não substituem alguém no local. As plataformas de perfuração e os caminhos de acesso são muitas vezes pequenos demais para se verem a 10 m, e o trabalho diário precisa de um responsável ambiental no terreno.
 #8eb48e5a
 A melhor altura para começar é antes de a mina abrir. A comunidade pode então dizer em que não se deve tocar, e que solo, sementes e plantas guardar para a recuperação. Se a mina já está a trabalhar ou encerrada, partimos da terra tal como está.
+#d72995e7
+A mineração é mais do que o dia em que uma mina fecha. Inclui a prospeção, o planeamento e o trabalho de cada dia, e cada etapa pode prejudicar a terra e a água, ou protegê-las. A reabilitação tem de fazer parte de todas elas. <1>O que fazer em cada etapa</1>

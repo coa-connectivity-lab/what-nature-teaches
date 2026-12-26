@@ -4,7 +4,7 @@
 
 *En français : [README.fr.md](README.fr.md).*
 
-Mine rehabilitation with nature and with the people who live on the land, by Linda Angulo Lopez, functional ecologist.
+Mine rehabilitation with nature and with the people who live on the land, by Linda Angulo Lopez, functional ecologist. It covers every stage of a mine: prospecting, planning, daily work and closure.
 
 **The site:** https://lindangulopez.github.io/what-nature-teaches/
 

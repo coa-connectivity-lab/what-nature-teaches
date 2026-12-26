@@ -1691,3 +1691,5 @@ Uharibifu mwingine hauwezi kutenduliwa, kama vile metali zinazofika kwenye maji 
 Picha za satelaiti hazichukui nafasi ya mtu aliyepo kwenye eneo. Sehemu za kuchimbia mashimo na njia za kufikia mara nyingi ni ndogo mno kuonekana kwa 10 m, na kazi ya kila siku inahitaji afisa wa mazingira uwanjani.
 #8eb48e5a
 Wakati bora wa kuanza ni kabla ya mgodi kufunguliwa. Hapo jamii inaweza kusema nini kisiguswe, na ni udongo, mbegu na mimea gani ihifadhiwe kwa ajili ya urejeshaji. Ikiwa mgodi tayari unafanya kazi au umefungwa, tunaanza na ardhi ilivyo.
+#d72995e7
+Uchimbaji wa madini ni zaidi ya siku ya kufunga mgodi. Unajumuisha utafutaji wa madini, upangaji na kazi ya kila siku, na kila hatua inaweza kudhuru ardhi na maji, au kuvilinda. Ukarabati wa ardhi lazima uwe sehemu ya hatua zote. <1>Nini cha kufanya katika kila hatua</1>

@@ -1692,3 +1692,5 @@ Omunye umonakalo awunakuhlehliswa, njengezinsimbi ezifinyelela emanzini angaphan
 Izithombe zesathelayithi azithathi indawo yomuntu okhona endaweni. Izindawo zokumba izimbobo nemigwaqo yokungena kuvame ukuba kuncane kakhulu ukuthi kubonakale ku-10 m, futhi umsebenzi wansuku zonke udinga isikhulu sezemvelo endaweni.
 #8eb48e5a
 Isikhathi esihle sokuqala singaphambi kokuba imayini ivulwe. Umphakathi ungasho-ke ukuthi yini okungafanele ithintwe, nokuthi iyiphi inhlabathi, imbewu nezitshalo okumele kugcinelwe ukuvuselela. Uma imayini isivele isebenza noma ivaliwe, siqala ngomhlaba njengoba unjalo.
+#d72995e7
+Ukumbiwa kwezimbiwa kungaphezu kosuku okuvalwa ngalo imayini. Kuhlanganisa ukuhlola izimbiwa, ukuhlela nomsebenzi wansuku zonke, futhi isigaba ngasinye singalimaza umhlaba namanzi, noma sikuvikele. Ukuvuselelwa komhlaba kumele kube yingxenye yazo zonke lezi zigaba. <1>Okumele kwenziwe esigabeni ngasinye</1>

@@ -4,7 +4,7 @@
 
 *In English: [README.md](README.md).*
 
-La réhabilitation minière avec la nature et avec les personnes qui vivent sur la terre, par Linda Angulo Lopez, écologue fonctionnelle.
+La réhabilitation minière avec la nature et avec les personnes qui vivent sur la terre, par Linda Angulo Lopez, écologue fonctionnelle. Toutes les étapes d'une mine sont concernées : prospection, planification, travail quotidien et fermeture.
 
 **Le site :** https://lindangulopez.github.io/what-nature-teaches/fr/
 
