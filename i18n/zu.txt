@@ -1762,3 +1762,5 @@ Izifundo zinikeza umkhuba wokuqala, endaweni yokuqeqesha. Azithathi indawo yesik
 Kunezikhala zokuvolontiya ezingu-134 e-Accra naseGoli: ividiyo yamasekhondi angu-110 ngesiNgisi, enemibhalo engezansi yesiNgisi (26 Disemba 2026). Ukulandisa ngezwi likaLinda, ingxenye yalo yenziwe nge-AI. Isithombe: amadube ePilanesberg National Park, South African Tourism, CC BY 2.0. <1>Linganisa futhi uphawule</1>. <2>Buka inkulumo yemizuzu eyi-15 yangomhla ka-23 Disemba 2026</2>.
 #0b48211e
 <1>Volontiya ngefomu</1> <2>Khetha indima yakho ku-GitHub</2>
+#711f4075
+Naku-YouTube: <1>buka ividiyo ku-YouTube</1>.

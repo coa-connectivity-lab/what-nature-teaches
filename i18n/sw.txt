@@ -1761,3 +1761,5 @@ Masomo yanatoa mazoezi ya kwanza, kwenye eneo la mafunzo. Hayachukui nafasi ya a
 Nafasi 134 za kujitolea ziko wazi Accra na Johannesburg: video ya sekunde 110 kwa Kiingereza, yenye manukuu ya Kiingereza (26 Desemba 2026). Usimulizi kwa sauti ya Linda, sehemu yake imetengenezwa kwa AI. Picha: pundamilia katika Hifadhi ya Taifa ya Pilanesberg, South African Tourism, CC BY 2.0. <1>Toa alama na maoni</1>. <2>Tazama hotuba ya dakika 15 ya 23 Desemba 2026</2>.
 #0b48211e
 <1>Jitolee kwa fomu</1> <2>Chagua jukumu lako kwenye GitHub</2>
+#711f4075
+Pia kwenye YouTube: <1>tazama video kwenye YouTube</1>.
