@@ -56,7 +56,7 @@
   ],
   "runtimePlatform": "Web browser",
   "softwareRequirements": [
-    "PDF.js 3.11.174 (included, Apache-2.0)"
+    "PDF.js 6.5.438 (included, Apache-2.0)"
   ],
   "isAccessibleForFree": true,
   "keywords": [

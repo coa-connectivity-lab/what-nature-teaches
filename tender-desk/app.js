@@ -221,7 +221,7 @@ async function readPdf(file) {
     if (doc.numPages > max) { say(plan ? `This plan has ${doc.numPages} pages. Tender Desk reads plans of up to ${max} pages: keep the management programme in one PDF.` : `This tender has ${doc.numPages} pages. Tender Desk reads tenders of up to ${max} pages, so that the list of requirements stays useful: keep the parts that set the requirements (instructions to bidders, terms of reference, evaluation) in one PDF.`); return false; }
     for (let i = 1; i <= doc.numPages; i++) { if (i % 20 === 0) say(`Reading page ${i} of ${doc.numPages}…`); const items = (await (await doc.getPage(i)).getTextContent()).items; pages.push(arabicItems(items) ? rtlText(items) : items.map(x => x.str + (x.hasEOL ? "\n" : "")).join("").replace(/[ \t]+/g, " ")); }
   } catch (e) { say(e && e.name === "PasswordException" ? "This PDF is protected by a password. Remove the password, or ask for an open copy." : "This file could not be read as a PDF. Check that it opens on your computer."); return false; }
-  finally { reading = false; if (doc) doc.destroy(); }
+  finally { reading = false; if (doc) doc.loadingTask.destroy(); }
   if (pages.join("").trim().length < 40 * pages.length) { say("This PDF has almost no text. It is probably a scan: run text recognition first."); return false; }
   if (plan) {
     if (!TD.canCommit(pages)) { say("Commitments mode reads plans in English, French, Portuguese, Swahili, isiZulu, Arabic and Amharic, and this one does not seem to be in one of them. It was not opened."); return false; }
