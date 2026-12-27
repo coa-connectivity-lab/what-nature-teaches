@@ -65,6 +65,15 @@ const suf=l=>l==='en'?'':'.'+l;
 const game=l=>l==='en'?'../../game/':l==='fr'?'../../fr/jeu/':`../../${l}/game/`;
 const voc=l=>l==='en'?'../../vocational-training/':l==='fr'?'../../fr/formation-professionnelle/':`../../${l}/vocational-training/`;
 
+// The table "Which lesson helps at each stage of a mine": written once, on the vocational training page of each language.
+// The hub list takes it with its notes; a hub page takes the table and its limits, not the links to the hubs and the tools, which it already has.
+const VOC=Object.fromEntries(Object.keys(L).map(l=>{const f=voc(l).replace('../../','')+'index.html',m=readFileSync(join(OUT,'..',f),'utf8').match(/<h3 id="stages">[\s\S]*?(?=\s*<\/section>)/)?.[0];
+  if(!m?.includes('<p class="small">'))throw new Error(`${f}: the table of stages (h3 id="stages") was not found`);return [l,m.replace(/<(\/?)h3/g,'<$1h2')]}));
+const stages=l=>VOC[l];
+const lessonStages=l=>`      <section>
+        ${VOC[l].replace('id="stages"',`id="${l}-stages"`).replace(/(<p class="small">.*?<\/p>)[\s\S]*/,'$1')}
+      </section>\n`;
+
 function tools(i,l,u){
   const a=[];
   if(T[i]){a.push(`<a href="../../tender-desk/?example=${T[i]}&amp;tender=${l}&amp;lang=${l}">${e(u.desk)}</a>`,`<a href="../../tender-desk/examples/${T[i]}${suf(l)}.pdf">${e(u.pdf)}</a>`)}
@@ -115,7 +124,7 @@ ${d.parts.map((p,i)=>`          <li><a href="#${l}-part-${i+1}">${e(p.t)}</a></l
           <li><a href="#${l}-test">${e(quiz[l].title)}</a></li>
         </ol>
       </nav>
-${thanks(h,l)}      <section>
+${lessonStages(l)}${thanks(h,l)}      <section>
         <h2>${e(u.hub)}</h2>
         <p><strong>${e(u.opens)}:</strong> ${h.year}. ${e(u.opensNote)}</p>
         <p>${e(u.spokes)} <a href="${game(l)}">${e(u.game)}</a></p>
@@ -163,10 +172,6 @@ for(const h of hubs){
   writeFileSync(join(OUT,h.slug,'index.html'),page({path:`hubs/${h.slug}/`,up:'../../',lang:h.langs[0],title:`${h.name[h.langs[0]]}: ${L[h.langs[0]].ui.training}`,desc:`Free training material in mine rehabilitation for the ${h.name.en} hub: six parts, a knowledge test and a certificate.`,
     main:tabs+h.langs.map(l=>body(h,l)).join('\n    '),script:`<script type="application/json" id="words">${JSON.stringify({words}).replace(/</g,'\\u003c')}</script>\n<script src="../fingerprint.js"></script>\n<script src="../hub.js?v=3"></script>\n`}));
 }
-// The table "Which lesson helps at each stage of a mine", with its notes: written once, on the vocational training page
-const table=readFileSync(join(OUT,'..','vocational-training','index.html'),'utf8').match(/<h3 id="stages">[\s\S]*?(?=\s*<\/section>)/)?.[0];
-if(!table)throw new Error('vocational-training/index.html: the table of stages (h3 id="stages") was not found');
-const stages=table.replace(/<(\/?)h3/g,'<$1h2').replace('href="../hubs/"','href="#hubs"');
 writeFileSync(join(OUT,'index.html'),page({path:'hubs/',up:'../',lang:'en',title:'Training material for the 21 hubs',desc:'Free training material in mine rehabilitation for 21 hubs, 20 across Africa and one in the Caribbean, each in its best-matching language and in English.',
   main:`<section class="hero">
       <h1>Training material for the 21 hubs</h1>
@@ -175,7 +180,7 @@ writeFileSync(join(OUT,'index.html'),page({path:'hubs/',up:'../',lang:'en',title
       <p lang="fr">Leçons gratuites sur la réhabilitation minière. Choisissez un pôle pour les lire dans sa langue et en anglais, tester vos connaissances et créer un certificat.</p>
     </section>
     <section>
-      ${stages}
+      ${stages('en').replace('href="../hubs/"','href="#hubs"')}
     </section>
     <ul class="hub-list" id="hubs">
 ${hubs.map(h=>`      <li><a href="${h.slug}/"><strong>${e(h.name.en)}</strong></a> <span>${h.langs.map(l=>`<span lang="${l}">${L[l].name}</span>`).join(' · ')} · ${h.year}</span> <span>PDF: ${h.langs.map(l=>`<a href="${h.slug}/${pdf(h,l)}" lang="${l}" aria-label="${e(h.name[l])}, ${L[l].name}, PDF">${L[l].name}</a>`).join(' · ')}</span></li>`).join('\n')}

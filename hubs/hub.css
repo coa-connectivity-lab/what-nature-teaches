@@ -36,6 +36,8 @@ button.button.ghost { border: 2px solid var(--accent); }
   header.site, footer, .to-top, .hub-tabs, .hub-toc, .button:not(.contact), .hub-test { display: none !important; }
   .hub-lang h2, .hub-lang h3 { break-after: avoid; }
   .hub-lang li { break-inside: avoid; }
+  .hub-lang table { min-width: 0 !important; }
+  .hub-lang tr { break-inside: avoid; }
 }
 .graduate h3 { margin: 0.2rem 0; }
 .graduate p { margin: 0.2rem 0; font-size: 0.95rem; }
