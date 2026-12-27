@@ -223,9 +223,9 @@ ${people.filter(p=>p.roles.some(r=>r.role==='leader')).map(p=>`      <div class=
         <summary><strong>${e(h.name.en)}</strong> <span>opens in ${h.year} · ${count(h)} places open</span></summary>
 ${people.flatMap(p=>p.roles.filter(r=>r.role==='language'&&(r.hubs==='all'||r.hubs.includes(h.slug))).map(r=>`        <p><strong><a href="../${p.slug}/">${e(p.name)}</a></strong><br>${e(title(r))}${r.language?`: ${e(r.language)}`:''}. This hub opens in ${h.year}, and we can start to collaborate now.</p>\n`)).join('')}        <div class="place">
           <h3>Co-leaders</h3>
-          <p>Lead the hub with me: plan its sessions and support its spoke leaders.${h.ocean?' The two co-leaders share the work: one for the land places, one for the ocean places.':''}</p>
+          <p>Lead the hub with me: plan its sessions and support its spoke leaders.${h.abroad?' The two co-leaders share the work: one for the places in this country, one for the places in the Caribbean and elsewhere in Africa.':''}</p>
           ${row('co-leader',h,'','Co-leader')}
-          <p>${h.ocean?`${btn('co-leader',h,'','Co-leader','Co-lead the land places','land places')} ${btn('co-leader',h,'','Co-leader','Co-lead the ocean places','ocean places')}`:btn('co-leader',h,'','Co-leader','Co-lead this hub')}</p>
+          <p>${h.abroad?`${btn('co-leader',h,'','Co-leader','Co-lead the places in this country','places in this country')} ${btn('co-leader',h,'','Co-leader','Co-lead the places in the Caribbean and elsewhere in Africa','places in the Caribbean and elsewhere in Africa')}`:btn('co-leader',h,'','Co-leader','Co-lead this hub')}</p>
           <p class="small">Other tasks for the whole hub: <a href="${e(ask('Language checker','',h))}">check a language</a> · <a href="${e(ask('Co-facilitator','',h))}">run sessions</a></p>
         </div>
 ${SPOKES.map((s,n)=>`        <div class="place">
@@ -233,7 +233,7 @@ ${SPOKES.map((s,n)=>`        <div class="place">
           <ul class="tasks">
 ${DUTY[s].filter((_,k)=>k<3||COAST.has(h.slug)).map(t=>`            <li>${free('contributor',h,s)?`<a href="${e(ask('Volunteer',s,h,t))}">${t}</a>`:t}</li>`).join('\n')}
           </ul>
-${h.ocean?`          <p class="small">In 2027: ${e(h.places.en[n])} (land) and ${e(h.ocean.en[n])} (ocean).</p>\n`:''}          ${row('spoke-leader',h,s,'Leader')}
+${h.abroad?`          <p class="small">In 2027: ${e(h.places.en[n])} and ${e(h.abroad.en[n])}.</p>\n`:''}          ${row('spoke-leader',h,s,'Leader')}
           ${row('contributor',h,s,'Volunteer')}
           <p>${btn('spoke-leader',h,s,'Spoke leader','Lead this topic')} ${btn('contributor',h,s,'Volunteer','Volunteer')}</p>
         </div>`).join('\n')}

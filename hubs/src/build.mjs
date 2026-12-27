@@ -42,9 +42,9 @@ const ONLINE={en:'Take the test and make your certificate online',fr:'Faites le 
 const pdf=(h,l)=>`training-${h.slug}-${l}.pdf`;
 const OPEN={en:'Open positions in this hub',fr:'Places à prendre dans ce pôle',pt:'Lugares abertos neste polo',sw:'Nafasi zilizo wazi katika kitovu hiki',zu:'Izikhundla ezivulekile kulesi sizinda',ar:'الأماكن المتاحة في هذا المحور',am:'በዚህ ማዕከል ክፍት ቦታዎች'};
 // Where the spokes of a hub start: [intro, the five topics, note]
-const PLACES={en:['Where the spokes start:',['Community trust','Land health','Clean water','Shared knowledge','Local wealth'],'These places are planned. No partner has joined there yet: would you like to be the first?','And on the coast, with the second co-leader:'],
-zu:['Lapho amagatsha aqala khona:',['Ukwethenjwa ngumphakathi','Impilo yomhlaba','Amanzi ahlanzekile','Ulwazi okwabelwana ngalo','Umnotho wendawo'],'Lezi zindawo zihleliwe. Akukabikho mlingani osejoyinile lapho: ungathanda ukuba ngowokuqala?','Nasogwini, nomholi ongumlekeleli wesibili:']};
-const places=(h,l)=>{if(!h.places)return '';const [a,t,b,c]=PLACES[l];return [[a,h.places],[c,h.ocean]].map(([x,s])=>`        <p>${e(x)}</p>
+const PLACES={en:['Where the spokes start:',['Community trust','Land health','Clean water','Shared knowledge','Local wealth'],'These places are planned. No partner has joined there yet: would you like to be the first?','And in the Caribbean and elsewhere in Africa, with the second co-leader:'],
+zu:['Lapho amagatsha aqala khona:',['Ukwethenjwa ngumphakathi','Impilo yomhlaba','Amanzi ahlanzekile','Ulwazi okwabelwana ngalo','Umnotho wendawo'],'Lezi zindawo zihleliwe. Akukabikho mlingani osejoyinile lapho: ungathanda ukuba ngowokuqala?','NaseCaribbean nakwezinye izindawo zase-Afrika, nomholi ongumlekeleli wesibili:']};
+const places=(h,l)=>{if(!h.places)return '';const [a,t,b,c]=PLACES[l];return [[a,h.places],[c,h.abroad]].map(([x,s])=>`        <p>${e(x)}</p>
         <ul>
 ${s[l].map((p,i)=>`          <li><strong>${e(t[i])}:</strong> ${e(p)}</li>`).join('\n')}
         </ul>\n`).join('')+`        <p>${e(b)}</p>\n`};
