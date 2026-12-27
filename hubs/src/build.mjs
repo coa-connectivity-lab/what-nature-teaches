@@ -163,6 +163,10 @@ for(const h of hubs){
   writeFileSync(join(OUT,h.slug,'index.html'),page({path:`hubs/${h.slug}/`,up:'../../',lang:h.langs[0],title:`${h.name[h.langs[0]]}: ${L[h.langs[0]].ui.training}`,desc:`Free training material in mine rehabilitation for the ${h.name.en} hub: six parts, a knowledge test and a certificate.`,
     main:tabs+h.langs.map(l=>body(h,l)).join('\n    '),script:`<script type="application/json" id="words">${JSON.stringify({words}).replace(/</g,'\\u003c')}</script>\n<script src="../fingerprint.js"></script>\n<script src="../hub.js?v=3"></script>\n`}));
 }
+// The table "Which lesson helps at each stage of a mine", with its notes: written once, on the vocational training page
+const table=readFileSync(join(OUT,'..','vocational-training','index.html'),'utf8').match(/<h3 id="stages">[\s\S]*?(?=\s*<\/section>)/)?.[0];
+if(!table)throw new Error('vocational-training/index.html: the table of stages (h3 id="stages") was not found');
+const stages=table.replace(/<(\/?)h3/g,'<$1h2').replace('href="../hubs/"','href="#hubs"');
 writeFileSync(join(OUT,'index.html'),page({path:'hubs/',up:'../',lang:'en',title:'Training material for the 21 hubs',desc:'Free training material in mine rehabilitation for 21 hubs, 20 across Africa and one in the Caribbean, each in its best-matching language and in English.',
   main:`<section class="hero">
       <h1>Training material for the 21 hubs</h1>
@@ -170,7 +174,10 @@ writeFileSync(join(OUT,'index.html'),page({path:'hubs/',up:'../',lang:'en',title
       <p>${e(STAGES.en)}</p>
       <p lang="fr">Leçons gratuites sur la réhabilitation minière. Choisissez un pôle pour les lire dans sa langue et en anglais, tester vos connaissances et créer un certificat.</p>
     </section>
-    <ul class="hub-list">
+    <section>
+      ${stages}
+    </section>
+    <ul class="hub-list" id="hubs">
 ${hubs.map(h=>`      <li><a href="${h.slug}/"><strong>${e(h.name.en)}</strong></a> <span>${h.langs.map(l=>`<span lang="${l}">${L[l].name}</span>`).join(' · ')} · ${h.year}</span> <span>PDF: ${h.langs.map(l=>`<a href="${h.slug}/${pdf(h,l)}" lang="${l}" aria-label="${e(h.name[l])}, ${L[l].name}, PDF">${L[l].name}</a>`).join(' · ')}</span></li>`).join('\n')}
     </ul>
     <p class="small">The year is the planned opening if I lead the hub; it can open earlier if someone else commits to leading it. The Portuguese, Swahili, Zulu, Arabic and Amharic lessons were translated by AI. In Arabic, <a href="../graduates/mohamed-ahmed-marei/">Mohamed Ahmed Marei</a> has checked the safety rules and the six lessons, but not yet the sentences added to Soil, Water, Plants and Records on 26 December 2026, the ocean sections or the test. The other languages have not been checked yet: <a href="../support/#validators">help to check one</a>.</p>`}));
